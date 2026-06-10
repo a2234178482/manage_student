@@ -1,0 +1,13 @@
+127.0.0.1 - - [09/Jun/2026:22:42:11 +0800] "GET /studentmanager/LoginServlet.do HTTP/1.1" 200 6630
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:42:26 +0800] "GET /studentmanager/LoginServlet.do HTTP/1.1" 200 6630
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:42:26 +0800] "GET /@vite/client HTTP/1.1" 404 649
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:42:54 +0800] "GET /studentmanager/LoginServlet.do HTTP/1.1" 200 6630
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:42:55 +0800] "GET /favicon.ico HTTP/1.1" 404 649
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:42:57 +0800] "POST /studentmanager/LoginServlet.do HTTP/1.1" 200 6704
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:01 +0800] "POST /studentmanager/LoginServlet.do HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:01 +0800] "GET /studentmanager/ListStudentServlet.do HTTP/1.1" 200 20633
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:01 +0800] "GET /css/style.css HTTP/1.1" 404 649
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:21 +0800] "GET /studentmanager/UpStudentServlet.do?sno=2021002 HTTP/1.1" 200 11341
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:21 +0800] "GET /css/style.css HTTP/1.1" 404 649
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:23 +0800] "GET /studentmanager/ListStudentServlet.do HTTP/1.1" 200 20633
+0:0:0:0:0:0:0:1 - - [09/Jun/2026:22:43:23 +0800] "GET /css/style.css HTTP/1.1" 404 649

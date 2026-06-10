@@ -1,0 +1,152 @@
+29-May-2026 20:12:57.087 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Server.服务器版本: Apache Tomcat/10.1.53
+29-May-2026 20:12:57.092 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器构建:        Mar 18 2026 13:50:42 UTC
+29-May-2026 20:12:57.092 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器版本号:      10.1.53.0
+29-May-2026 20:12:57.093 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 操作系统名称:      Windows 11
+29-May-2026 20:12:57.093 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log OS.版本:           10.0
+29-May-2026 20:12:57.093 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 架构:              amd64
+29-May-2026 20:12:57.093 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java 环境变量:     C:\Program Files\Java\jdk-17
+29-May-2026 20:12:57.094 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java虚拟机版本:    17.0.17+8-LTS-360
+29-May-2026 20:12:57.094 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log JVM.供应商:        Oracle Corporation
+29-May-2026 20:12:57.094 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     D:\java——code\java web\tomcat-base
+29-May-2026 20:12:57.094 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     D:\tomcat\apache-tomcat-10.1.53
+29-May-2026 20:12:57.103 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.config.file=d:\java——code\java web\tomcat-base\conf\logging.properties
+29-May-2026 20:12:57.104 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+29-May-2026 20:12:57.104 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djdk.tls.ephemeralDHKeySize=2048
+29-May-2026 20:12:57.105 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+29-May-2026 20:12:57.105 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dsun.io.useCanonCaches=false
+29-May-2026 20:12:57.105 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang=ALL-UNNAMED
+29-May-2026 20:12:57.106 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+29-May-2026 20:12:57.106 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.io=ALL-UNNAMED
+29-May-2026 20:12:57.106 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util=ALL-UNNAMED
+29-May-2026 20:12:57.106 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+29-May-2026 20:12:57.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+29-May-2026 20:12:57.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.base=d:\java——code\java web\tomcat-base
+29-May-2026 20:12:57.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.home=d:\tomcat\apache-tomcat-10.1.53
+29-May-2026 20:12:57.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.io.tmpdir=d:\java——code\java web\tomcat-base\temp
+29-May-2026 20:12:57.112 信息 [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent 使用APR版本[1.7.6]加载了基于APR的Apache Tomcat本机库[2.0.14]。
+29-May-2026 20:12:57.117 信息 [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL成功初始化 [OpenSSL 3.5.5 27 Jan 2026]
+29-May-2026 20:12:57.338 信息 [main] org.apache.coyote.AbstractProtocol.init 初始化协议处理器 ["http-nio-8080"]
+29-May-2026 20:12:57.362 信息 [main] org.apache.catalina.startup.Catalina.load 服务器在[496]毫秒内初始化
+29-May-2026 20:12:57.404 严重 [main] org.apache.catalina.users.MemoryUserDatabase.open 指定用户数据库[conf/tomcat-users.xml]未找到
+29-May-2026 20:12:57.410 信息 [main] org.apache.catalina.core.StandardService.startInternal 正在启动服务[Catalina]
+29-May-2026 20:12:57.410 信息 [main] org.apache.catalina.core.StandardEngine.startInternal 正在启动 Servlet 引擎：[Apache Tomcat/10.1.53]
+29-May-2026 20:12:57.423 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 正在部署部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]。
+29-May-2026 20:12:57.444 警告 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]中值为[/studentmanager]的路径属性已被忽略
+29-May-2026 20:12:59.180 信息 [main] org.apache.jasper.servlet.TldScanner.scanJars 至少有一个JAR被扫描用于TLD但尚未包含TLD。 为此记录器启用调试日志记录，以获取已扫描但未在其中找到TLD的完整JAR列表。 在扫描期间跳过不需要的JAR可以缩短启动时间和JSP编译时间。
+29-May-2026 20:12:59.273 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]的部署已在[1,848]ms内完成
+29-May-2026 20:12:59.274 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 正在部署部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]。
+29-May-2026 20:12:59.275 警告 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]中值为[/UserManage]的路径属性已被忽略
+29-May-2026 20:12:59.667 信息 [main] org.apache.jasper.servlet.TldScanner.scanJars 至少有一个JAR被扫描用于TLD但尚未包含TLD。 为此记录器启用调试日志记录，以获取已扫描但未在其中找到TLD的完整JAR列表。 在扫描期间跳过不需要的JAR可以缩短启动时间和JSP编译时间。
+29-May-2026 20:12:59.672 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]的部署已在[398]ms内完成
+29-May-2026 20:12:59.674 信息 [main] org.apache.coyote.AbstractProtocol.start 开始协议处理句柄["http-nio-8080"]
+29-May-2026 20:12:59.757 信息 [main] org.apache.catalina.startup.Catalina.start [2395]毫秒后服务器启动
+29-May-2026 20:14:28.093 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Server.服务器版本: Apache Tomcat/10.1.53
+29-May-2026 20:14:28.098 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器构建:        Mar 18 2026 13:50:42 UTC
+29-May-2026 20:14:28.099 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器版本号:      10.1.53.0
+29-May-2026 20:14:28.099 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 操作系统名称:      Windows 11
+29-May-2026 20:14:28.099 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log OS.版本:           10.0
+29-May-2026 20:14:28.100 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 架构:              amd64
+29-May-2026 20:14:28.100 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java 环境变量:     C:\Program Files\Java\jdk-17
+29-May-2026 20:14:28.100 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java虚拟机版本:    17.0.17+8-LTS-360
+29-May-2026 20:14:28.100 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log JVM.供应商:        Oracle Corporation
+29-May-2026 20:14:28.100 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     D:\java——code\java web\tomcat-base
+29-May-2026 20:14:28.101 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     D:\tomcat\apache-tomcat-10.1.53
+29-May-2026 20:14:28.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.config.file=d:\java——code\java web\tomcat-base\conf\logging.properties
+29-May-2026 20:14:28.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+29-May-2026 20:14:28.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djdk.tls.ephemeralDHKeySize=2048
+29-May-2026 20:14:28.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+29-May-2026 20:14:28.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dsun.io.useCanonCaches=false
+29-May-2026 20:14:28.107 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang=ALL-UNNAMED
+29-May-2026 20:14:28.109 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+29-May-2026 20:14:28.109 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.io=ALL-UNNAMED
+29-May-2026 20:14:28.109 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util=ALL-UNNAMED
+29-May-2026 20:14:28.109 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+29-May-2026 20:14:28.109 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+29-May-2026 20:14:28.109 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.base=d:\java——code\java web\tomcat-base
+29-May-2026 20:14:28.110 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.home=d:\tomcat\apache-tomcat-10.1.53
+29-May-2026 20:14:28.110 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.io.tmpdir=d:\java——code\java web\tomcat-base\temp
+29-May-2026 20:14:28.113 信息 [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent 使用APR版本[1.7.6]加载了基于APR的Apache Tomcat本机库[2.0.14]。
+29-May-2026 20:14:28.118 信息 [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL成功初始化 [OpenSSL 3.5.5 27 Jan 2026]
+29-May-2026 20:14:28.307 信息 [main] org.apache.coyote.AbstractProtocol.init 初始化协议处理器 ["http-nio-8080"]
+29-May-2026 20:14:28.330 信息 [main] org.apache.catalina.startup.Catalina.load 服务器在[394]毫秒内初始化
+29-May-2026 20:14:28.360 严重 [main] org.apache.catalina.users.MemoryUserDatabase.open 指定用户数据库[conf/tomcat-users.xml]未找到
+29-May-2026 20:14:28.364 信息 [main] org.apache.catalina.core.StandardService.startInternal 正在启动服务[Catalina]
+29-May-2026 20:14:28.364 信息 [main] org.apache.catalina.core.StandardEngine.startInternal 正在启动 Servlet 引擎：[Apache Tomcat/10.1.53]
+29-May-2026 20:14:28.376 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 正在部署部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]。
+29-May-2026 20:14:28.391 警告 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]中值为[/studentmanager]的路径属性已被忽略
+29-May-2026 20:14:30.173 信息 [main] org.apache.jasper.servlet.TldScanner.scanJars 至少有一个JAR被扫描用于TLD但尚未包含TLD。 为此记录器启用调试日志记录，以获取已扫描但未在其中找到TLD的完整JAR列表。 在扫描期间跳过不需要的JAR可以缩短启动时间和JSP编译时间。
+29-May-2026 20:14:30.296 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]的部署已在[1,917]ms内完成
+29-May-2026 20:14:30.296 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 正在部署部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]。
+29-May-2026 20:14:30.297 警告 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]中值为[/UserManage]的路径属性已被忽略
+29-May-2026 20:14:30.794 信息 [main] org.apache.jasper.servlet.TldScanner.scanJars 至少有一个JAR被扫描用于TLD但尚未包含TLD。 为此记录器启用调试日志记录，以获取已扫描但未在其中找到TLD的完整JAR列表。 在扫描期间跳过不需要的JAR可以缩短启动时间和JSP编译时间。
+29-May-2026 20:14:30.800 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]的部署已在[504]ms内完成
+29-May-2026 20:14:30.806 信息 [main] org.apache.coyote.AbstractProtocol.start 开始协议处理句柄["http-nio-8080"]
+29-May-2026 20:14:30.939 信息 [main] org.apache.catalina.startup.Catalina.start [2609]毫秒后服务器启动
+29-May-2026 20:19:14.614 信息 [main] org.apache.catalina.core.StandardServer.await 通过关闭端口接收到有效的关闭命令。正在停止服务器实例。
+29-May-2026 20:19:14.615 信息 [main] org.apache.coyote.AbstractProtocol.pause 暂停ProtocolHandler["http-nio-8080"]
+29-May-2026 20:19:15.142 信息 [main] org.apache.catalina.core.StandardService.stopInternal 正在停止服务[Catalina]
+29-May-2026 20:19:15.146 警告 [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc Web应用程序 [studentmanager] 注册了JDBC驱动程序 [com.mysql.cj.jdbc.Driver]，但在Web应用程序停止时无法注销它。 为防止内存泄漏，JDBC驱动程序已被强制取消注册。
+29-May-2026 20:19:15.147 警告 [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads Web应用程序[studentmanager]似乎启动了一个名为[mysql-cj-abandoned-connection-cleanup]的线程，但未能停止它。这很可能会造成内存泄漏。线程的堆栈跟踪：[
+ java.base@17.0.17/java.lang.Object.wait(Native Method)
+ java.base@17.0.17/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:842)]
+29-May-2026 20:19:15.160 信息 [main] org.apache.coyote.AbstractProtocol.stop 正在停止ProtocolHandler ["http-nio-8080"]
+29-May-2026 20:19:15.174 信息 [main] org.apache.coyote.AbstractProtocol.destroy 正在销毁协议处理器 ["http-nio-8080"]
+29-May-2026 20:29:31.912 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Server.服务器版本: Apache Tomcat/10.1.53
+29-May-2026 20:29:31.917 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器构建:        Mar 18 2026 13:50:42 UTC
+29-May-2026 20:29:31.917 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 服务器版本号:      10.1.53.0
+29-May-2026 20:29:31.918 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 操作系统名称:      Windows 11
+29-May-2026 20:29:31.918 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log OS.版本:           10.0
+29-May-2026 20:29:31.918 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 架构:              amd64
+29-May-2026 20:29:31.918 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java 环境变量:     C:\Program Files\Java\jdk-17
+29-May-2026 20:29:31.918 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log Java虚拟机版本:    17.0.17+8-LTS-360
+29-May-2026 20:29:31.919 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log JVM.供应商:        Oracle Corporation
+29-May-2026 20:29:31.919 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:     D:\java——code\java web\tomcat-base
+29-May-2026 20:29:31.919 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:     D:\tomcat\apache-tomcat-10.1.53
+29-May-2026 20:29:31.926 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.config.file=d:\java——code\java web\tomcat-base\conf\logging.properties
+29-May-2026 20:29:31.926 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+29-May-2026 20:29:31.926 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djdk.tls.ephemeralDHKeySize=2048
+29-May-2026 20:29:31.928 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+29-May-2026 20:29:31.928 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dsun.io.useCanonCaches=false
+29-May-2026 20:29:31.928 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang=ALL-UNNAMED
+29-May-2026 20:29:31.928 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.io=ALL-UNNAMED
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util=ALL-UNNAMED
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.base=d:\java——code\java web\tomcat-base
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Dcatalina.home=d:\tomcat\apache-tomcat-10.1.53
+29-May-2026 20:29:31.929 信息 [main] org.apache.catalina.startup.VersionLoggerListener.log 命令行参数：       -Djava.io.tmpdir=d:\java——code\java web\tomcat-base\temp
+29-May-2026 20:29:31.934 信息 [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent 使用APR版本[1.7.6]加载了基于APR的Apache Tomcat本机库[2.0.14]。
+29-May-2026 20:29:31.937 信息 [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL成功初始化 [OpenSSL 3.5.5 27 Jan 2026]
+29-May-2026 20:29:32.090 信息 [main] org.apache.coyote.AbstractProtocol.init 初始化协议处理器 ["http-nio-8080"]
+29-May-2026 20:29:32.109 信息 [main] org.apache.catalina.startup.Catalina.load 服务器在[363]毫秒内初始化
+29-May-2026 20:29:32.141 严重 [main] org.apache.catalina.users.MemoryUserDatabase.open 指定用户数据库[conf/tomcat-users.xml]未找到
+29-May-2026 20:29:32.145 信息 [main] org.apache.catalina.core.StandardService.startInternal 正在启动服务[Catalina]
+29-May-2026 20:29:32.145 信息 [main] org.apache.catalina.core.StandardEngine.startInternal 正在启动 Servlet 引擎：[Apache Tomcat/10.1.53]
+29-May-2026 20:29:32.159 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 正在部署部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]。
+29-May-2026 20:29:32.178 警告 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]中值为[/studentmanager]的路径属性已被忽略
+29-May-2026 20:29:33.668 信息 [main] org.apache.jasper.servlet.TldScanner.scanJars 至少有一个JAR被扫描用于TLD但尚未包含TLD。 为此记录器启用调试日志记录，以获取已扫描但未在其中找到TLD的完整JAR列表。 在扫描期间跳过不需要的JAR可以缩短启动时间和JSP编译时间。
+29-May-2026 20:29:33.744 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\studentmanager.xml]的部署已在[1,584]ms内完成
+29-May-2026 20:29:33.744 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 正在部署部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]。
+29-May-2026 20:29:33.745 警告 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]中值为[/UserManage]的路径属性已被忽略
+29-May-2026 20:29:34.076 信息 [main] org.apache.jasper.servlet.TldScanner.scanJars 至少有一个JAR被扫描用于TLD但尚未包含TLD。 为此记录器启用调试日志记录，以获取已扫描但未在其中找到TLD的完整JAR列表。 在扫描期间跳过不需要的JAR可以缩短启动时间和JSP编译时间。
+29-May-2026 20:29:34.080 信息 [main] org.apache.catalina.startup.HostConfig.deployDescriptor 部署描述符[D:\java——code\java web\tomcat-base\conf\Catalina\localhost\UserManage.xml]的部署已在[336]ms内完成
+29-May-2026 20:29:34.083 信息 [main] org.apache.coyote.AbstractProtocol.start 开始协议处理句柄["http-nio-8080"]
+29-May-2026 20:29:34.163 信息 [main] org.apache.catalina.startup.Catalina.start [2053]毫秒后服务器启动
+29-May-2026 20:50:10.135 信息 [main] org.apache.catalina.core.StandardServer.await 通过关闭端口接收到有效的关闭命令。正在停止服务器实例。
+29-May-2026 20:50:10.136 信息 [main] org.apache.coyote.AbstractProtocol.pause 暂停ProtocolHandler["http-nio-8080"]
+29-May-2026 20:50:10.792 信息 [main] org.apache.catalina.core.StandardService.stopInternal 正在停止服务[Catalina]
+29-May-2026 20:50:10.797 警告 [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc Web应用程序 [studentmanager] 注册了JDBC驱动程序 [com.mysql.cj.jdbc.Driver]，但在Web应用程序停止时无法注销它。 为防止内存泄漏，JDBC驱动程序已被强制取消注册。
+29-May-2026 20:50:10.799 警告 [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads Web应用程序[studentmanager]似乎启动了一个名为[mysql-cj-abandoned-connection-cleanup]的线程，但未能停止它。这很可能会造成内存泄漏。线程的堆栈跟踪：[
+ java.base@17.0.17/java.lang.Object.wait(Native Method)
+ java.base@17.0.17/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:842)]
+29-May-2026 20:50:10.813 信息 [main] org.apache.coyote.AbstractProtocol.stop 正在停止ProtocolHandler ["http-nio-8080"]
+29-May-2026 20:50:10.832 信息 [main] org.apache.coyote.AbstractProtocol.destroy 正在销毁协议处理器 ["http-nio-8080"]

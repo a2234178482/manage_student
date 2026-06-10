@@ -1,0 +1,11 @@
+# 复制本文件为 deploy.config 后按本机环境修改
+# Windows 路径可使用反斜杠或正斜杠
+
+JAVA_HOME=C:\Program Files\Java\jdk-17
+CATALINA_HOME=D:\tomcat\apache-tomcat-10.1.53
+MYSQL_BIN=C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe
+MYSQL_USER=root
+MYSQL_PASS=your_mysql_password
+
+# 可选：HTTP 端口（需与 tomcat-base/conf/server.xml 中 Connector 一致）
+HTTP_PORT=8080
